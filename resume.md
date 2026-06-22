@@ -2,7 +2,7 @@
 
 📍 Coimbatore, India  
 📞 +91-9790642351  
-📧 anugragha2351@gmail.com  
+📧 anugraghasp2351@gmail.com  
 🔗 [LinkedIn](https://www.linkedin.com/in/anugragha-b-s-b7a4312a0)
 
 ---
